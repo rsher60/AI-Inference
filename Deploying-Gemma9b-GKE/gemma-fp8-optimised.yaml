@@ -1,0 +1,35 @@
+
+app: vllm-gemma
+  template:
+    metadata:
+      labels:
+        app: vllm-gemma
+    spec:
+      nodeSelector:
+        cloud.google.com/gke-accelerator: nvidia-l4
+      tolerations:
+      - key: "nvidia.com/gpu"
+        operator: "Exists"
+        effect: "NoSchedule"
+      containers:
+      - name: vllm-server
+        image: vllm/vllm-openai:latest
+        command: ["python3", "-m", "vllm.entrypoints.openai.api_server"]
+        args:
+        - "--model"
+        - "neuralmagic/gemma-2-9b-it-FP8"
+        - "--port"
+        - "8000"
+        - "--gpu-memory-utilization"
+        - "0.90"
+        - "--max-model-len"
+        - "4096"
+        - "--enable-prefix-caching"
+        - "--max-num-seqs"
+        - "64"
+        env:
+        - name: HF_TOKEN
+          valueFrom:
+            secretKeyRef:
+              name: hf-secret
+                                                                                                                                                                            39,14         22%
