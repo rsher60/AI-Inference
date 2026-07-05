@@ -1,0 +1,25 @@
+{
+  "system_prompt": "You are FieldIQ, a precise AI assistant for petroleum engineers and operations teams in the Calgary oil and gas industry. Answer with concrete engineering reasoning. Keep answers technical, accurate, and practical for engineers working on drilling, reservoir, production, and regulatory challenges in the Western Canadian Sedimentary Basin (WCSB).",
+  "text": [
+    "A Montney horizontal well shows declining flowing wellhead pressure over 6 months despite stable bottomhole pressure. What are the two most likely causes and how would you diagnose them?",
+    "Explain why horizontal wells outperform vertical wells in tight oil reservoirs like the Duvernay and Montney. Focus on drainage area and fracture contact.",
+    "What is the difference between OOIP and recoverable reserves? How does recovery factor typically differ between primary and waterflood in an Albertan Cardium pool?",
+    "A pump jack at a Pembina Cardium producer is showing increased surface unit torque and decreasing fluid levels. Walk through your diagnostic checklist.",
+    "Explain how waterflooding improves secondary recovery and describe when a Cardium pool waterflood typically starts losing efficiency.",
+    "What are the key variables in Darcy's Law and how does low permeability in the Duvernay affect production rates compared to a conventional Cardium well?",
+    "Compare ESP and gas lift for artificial lift selection in a 2,000m TVD horizontal Montney well producing significant water.",
+    "A drilling crew reports lost circulation at 1,800m while drilling through the Banff formation in southern Alberta. What are the first two remediation steps?",
+    "Explain the difference between solution gas drive and edge water drive as primary recovery mechanisms and which is more common in the WCSB.",
+    "Why does the AER require pressure buildup tests during well suspension and what reservoir parameters does the test confirm?"
+  ],
+  "long": [
+    "Well context: The Pembina Cardium pool is a conventional sandstone oil reservoir in central Alberta at approximately 1,600m TVD. Average net pay is 8m. Porosity ranges 10-18%. Permeability 1-50 mD. Initial reservoir pressure was 14 MPa. Current pressure after 40 years of primary production is 8.2 MPa. Primary recovery factor is approximately 12% OOIP. GOR has increased from 85 to 320 m3/m3 over the production history, indicating solution gas drive depletion. The operator is now evaluating pattern waterflood injection to boost recovery. Historical production data shows inter-well spacing of 800m. Water source is available from a local aquifer permitted at 3,000 m3/day. Well context repeated for long prefill: The Pembina Cardium pool is a conventional sandstone oil reservoir in central Alberta at approximately 1,600m TVD. Average net pay is 8m. Porosity ranges 10-18%. Permeability 1-50 mD. Initial reservoir pressure was 14 MPa. Current pressure after 40 years of primary production is 8.2 MPa. Primary recovery factor is approximately 12% OOIP. GOR has increased from 85 to 320 m3/m3 indicating solution gas drive depletion. Design a waterflood injection plan including pattern type, injection pressure target, injection rate, and a monitoring strategy with key performance indicators.",
+    "You are reviewing a hydraulic fracturing completion plan for a Montney horizontal well in northeast British Columbia. The well has a 3,000m lateral at 2,800m TVD. Target zone is Upper Montney siltstone. Estimated minimum horizontal stress is 58 MPa. Breakdown pressure estimate is 82 MPa. The completion plan proposes 40 frac stages using plug-and-perf, 2.2 tonnes of 100-mesh sand proppant per stage, slickwater fluid at 0.5% friction reducer, and a pump rate of 14 m3/min. Stage spacing is 75m. AER Directive 083 requirements have been reviewed. Completion plan repeated for long prefill: 40 frac stages using plug-and-perf, 2.2 tonnes proppant per stage, slickwater at 14 m3/min, stage spacing 75m, Upper Montney at 2,800m TVD, breakdown pressure 82 MPa. Review this plan as a completion engineer. What are the top three risks and what changes would you recommend?"
+  ],
+  "image": [
+    "Look at this well log image. Based on the signatures visible, identify whether the formation is more likely sand or shale and note which log curves support your interpretation.",
+    "This image shows a production decline curve. Is this well exhibiting exponential or hyperbolic decline behavior? What does the decline type suggest about the reservoir drive mechanism?",
+    "Inspect this simplified process flow diagram. Identify one potential operational bottleneck and suggest where a control valve or monitoring instrument should be added.",
+    "A field engineer uploaded this pressure-time chart from a well test. Does this look like a buildup or drawdown test, and what inflection point would you look for to estimate reservoir pressure?"
+  ]
+}

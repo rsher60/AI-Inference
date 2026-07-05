@@ -1,0 +1,32 @@
+{
+  "config": {
+    "url": "https://rsher60--fieldiq-smoke-serve.modal.run",
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "mode": "text",
+    "users": 5,
+    "duration": 30,
+    "ramp_up": 5,
+    "max_tokens": 64,
+    "request_timeout": 180,
+    "min_pause": 0.2,
+    "max_pause": 1.2,
+    "label": "smoke",
+    "total_gpus": 1
+  },
+  "results": {
+    "total_requests": 68,
+    "total_errors": 0,
+    "error_rate": 0.0,
+    "total_stream_chunks": 4348,
+    "ttft_p50_ms": 211.28262497950345,
+    "ttft_p95_ms": 331.6030419955496,
+    "ttft_p99_ms": 1524.9410830147099,
+    "itl_p50_ms": 17.653007269559783,
+    "itl_p95_ms": 19.399527127259514,
+    "latency_p50_ms": 1331.570958980592,
+    "latency_p95_ms": 1532.031333015766,
+    "per_request_tps_mean": 47.25849227126959,
+    "aggregate_stream_chunks_per_s": 144.81571793322416,
+    "requests_per_s": 2.2648272353862104
+  }
+}
